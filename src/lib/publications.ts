@@ -36,6 +36,18 @@ export const publications: Publication[] = [
     tags: ["Founder", "Laboratory", "Introduction", "Vision"],
     status: "published",
   },
+  {
+    slug: "dark-web-marketplace-osint-case-study",
+    title:
+      "Identifying Duplicate Dark-Web Marketplace Infrastructure: An OSINT Case Study",
+    description:
+      "A passive OSINT case study of two apparently separate dark-web marketplaces displaying nearly identical layouts, catalogues, vendors and ratings.",
+    date: "2026-12-21",
+    dateDisplay: "December 21, 2026",
+    readTime: "7 min read",
+    tags: ["OSINT", "Cybersecurity", "Dark Web", "Case Study"],
+    status: "published",
+  },
 ];
 
 export function getAllPublications(): Publication[] {
